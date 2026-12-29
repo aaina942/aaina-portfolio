@@ -46,7 +46,7 @@ nav{position:sticky;top:14px;z-index:20;display:flex;justify-content:center;padd
 .btn.solid{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn svg{width:18px;height:18px}
 .photo{grid-column:span 4;padding:0;min-height:520px;background:#3b3d44}
-.photo img{object-fit:cover;object-position:50% 20%}
+.photo img{object-fit:cover;object-position:50% 32%}
 .photo .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.92);color:#0e0e12;border:0}
 .small{grid-column:span 3;min-height:170px;display:flex;flex-direction:column;justify-content:space-between}
 .small .k{font-size:14px;color:var(--soft)}
